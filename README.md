@@ -100,3 +100,39 @@ data-analyst-n8n-ai-automation/
 ├── 04-n8n-automation/
 ├── 05-ai-automation/
 └── 06-end-to-end-project/
+
+## 📊 Project 06 — Exploratory Data Analysis (EDA)
+
+**Objective:** Analyze sales data to identify revenue, pricing, quantity, and business performance insights.
+
+**Tools:**
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+
+**Analysis Performed:**
+- Revenue Analysis
+- Product Pricing Analysis
+- Quantity Performance Analysis
+- Quantity vs Revenue
+- Price vs Revenue
+- Correlation Analysis
+- Data Quality Check
+- Business Insights & Recommendations
+
+**Key Findings:**
+- Total Revenue: 311,111
+- Total Quantity Sold: 4,848
+- Price-Revenue Correlation: 0.683
+- Quantity-Revenue Correlation: 0.644
+- No missing values
+- No duplicate rows
+
+**Output:**
+- Exploratory Data Analysis notebook
+- Data visualizations
+- Business insights
+- Business recommendations
+
+[View Project 06](./PROJECT_06_-_EXPLORATORY_DATA_ANALYSIS_(EDA).ipynb)
