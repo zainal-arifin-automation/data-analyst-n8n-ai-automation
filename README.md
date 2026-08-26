@@ -136,3 +136,38 @@ data-analyst-n8n-ai-automation/
 - Business recommendations
 
 [View Project 06](./PROJECT_06_-_EXPLORATORY_DATA_ANALYSIS_(EDA).ipynb)
+
+### Project 07 — Cafe Sales Data Visualization
+
+**Objective:**  
+Transform cafe sales data into clear and meaningful visualizations to identify sales trends, product performance, revenue distribution, and the relationship between quantity and revenue.
+
+**Tools:**
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook / Google Colab
+
+**Analysis & Visualizations:**
+- Monthly Sales Trend
+- Sales by Product
+- Top 10 Products by Revenue
+- Revenue Distribution
+- Quantity vs Revenue
+
+**Key Insights:**
+- Monthly revenue shows noticeable fluctuations throughout the year.
+- Revenue contribution varies significantly across products.
+- A small group of products generates the highest revenue.
+- Transaction revenue is concentrated in the lower-to-middle range.
+- Higher quantities are generally associated with higher transaction revenue.
+
+**Business Recommendations:**
+- Focus on high-performing products.
+- Monitor monthly sales fluctuations.
+- Evaluate product-level performance.
+- Encourage higher transaction value through bundles or promotions.
+- Use data visualization to support business decision-making.
+
+**Project File:**  
+[PROJECT 07 — Cafe Sales Visualization](./PROJECT_07_CAFE_SALES_VISUALIZATION.ipynb)
